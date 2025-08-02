@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>몽미</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+</head>
+<body>
+  <!-- 헤더 -->
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="img/묭미로고.jpg" alt="묭미 로고">
+      </div>
+      <nav>
+        <a href="#" class="home">HOME</a>
+        <a href="#">서비스</a>
+        <a href="#">회사소개</a>
+        <a href="#">다운로드</a>
+        <a href="#">제휴문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 소개 -->
+  <section class="main-intro">
+    <div class="container">
+      <div class="main-left">
+        <h1 class="main-ment"><span class="main-ment-title">사랑하는 우리아이,<br><span class="main-ment-desc">묭미로 더 쉽게 케어해요</h1>
+        <p>내가 사는 지역의 애견 미용실을 한눈에</p>
+        <div class="app" style="display: flex; align-items: center; gap: 20px;">
+          <img src="img/dog.png" alt="강아지" class="main-dog">
+          <div class="abtn" style="display: flex; gap: 8px;">
+            <a href="#"> <img src="img/googleplay.png" alt="구글플레이"></a>
+            <a href="#"> <img src="img/appstore.png" alt="앱스토어"></a>
+          </div>
+        </div>
+
+        <!-- ★여기에 검색박스 삽입!★ -->
+        <div class="search-bar" style="margin: 32px 0 0 0;">
+          <input type="text" id="salon-search" placeholder="지역명을 입력하세요 (예: 대구, 부산, 안동)">
+          <button id="salon-search-button">검색</button>
+        </div>
+        <div id="search-results" class="salon-list"></div>
+
+
+      </div>
+      <div class="main-right">
+        <div class="service-cards">
+          <img src="img/phonemockup.png" alt="카드 전체 이미지" class="card-full-img">
+        </div>
+      </div>
+    </div>
+    <div class="rundog"><img src="img/rundog.png" alt="강아지" class="main-dog-bottom"></div>
+
+    
+
+  </section>
+
+  <!-- 서비스 안내 -->
+  <section class="service-info">
+    <div class="container">
+      <h2>쉽고 빠르게, 우리 지역<br>애견미용 및 서비스 장소를 찾을 수 있어요</h2>
+      <div class="service-icons">
+        <p></p>
+        <div><img src="img/roundjump.png">유치원</div>
+        <div><img src="img/roundwasing.png">미용케어</div>
+        <div><img src="img/roundsleep.png">호텔돌봄</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 케어 장소 안내 -->
+  <section class="care-map">
+    <div class="container">
+      <h2>대한민국 어디서든<br>우리 아이 케어 장소를 한번에!</h2>
+      <img src="img/map.png" alt="지도 이미지">
+    </div>
+  </section>
+
+  <!-- 가격 비교/예약 안내 -->
+  <section class="price-reserve">
+    <div class="container">
+      <h2>우리 반려동물 정보만 입력하면 가격선도 한눈에</h2>
+      <div class="price-cards">
+        <div><img src="img/cafe.png">유치원비</div>
+        <div><img src="img/haircut.png">미용비</div>
+        <div><img src="img/hotel.png">호텔비</div>
+      </div>
+      <p>케어가능여부, 예약, 가격도 한번에 확인 가능해요!</p>
+    </div>
+  </section>
+
+  <!-- 파트너 모집 안내 -->
+  <section class="partner">
+    <div class="container">
+      <h2>몽미와 함께 할 정직한 가격과 서비스를 공유하실<br>몽미 파트너사를 모집합니다!</h2>
+      <img src="img/partner.png" alt="파트너 이미지">
+    </div>
+  </section>
+
+  <!-- 커뮤니티/소통 안내 -->
+  <section class="community">
+    <div class="container">
+      <h2>사람들과 함께<br>몽미 파트너사와 소통도 할 수 있어요.</h2>
+      <img src="img/community.png" alt="커뮤니티 이미지">
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">
+        <img src="img/mainlogo.png" alt="몽미 로고">
+        <span>묭미</span>
+      </div>
+      <p>사랑하는 우리 아이, 묭미로 더 쉽게 케어해요</p>
+      <small>©묭미. All rights reserved.</small>
+    </div>
+  </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html> 
